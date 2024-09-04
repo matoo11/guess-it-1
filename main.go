@@ -30,6 +30,7 @@ func main() {
 		fmt.Printf("%v %v\n", lowbound, upbound)
 	}
 }
+
 func Average(arr []int) float64 {
 	if len(arr) == 0 {
 		return 0 // Avoid division by zero if slice is empty

@@ -1,3 +1,3 @@
-module ms
+module guessit
 
 go 1.23.0
